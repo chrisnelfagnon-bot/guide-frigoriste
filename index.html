@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vente E-book - Guide Technique</title>
+    <style>
+        /* --- Styles Généraux --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- Section Héro (Haut de page) --- */
+        .hero {
+            background-color: #1e3a8a; /* Bleu royal pro */
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        /* --- Boutons --- */
+        .btn-action {
+            background-color: #f59e0b; /* Jaune/Orange dynamique */
+            color: #1e293b;
+            font-size: 1.2rem;
+            font-weight: bold;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn-action:hover {
+            background-color: #d97706;
+            transform: translateY(-2px);
+        }
+
+        /* --- Section Contenu / Sommaire --- */
+        .features {
+            background: white;
+            padding: 40px;
+            margin: 40px 0;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        .features h2 {
+            color: #1e3a8a;
+            border-left: 5px solid #f59e0b;
+            padding-left: 10px;
+        }
+
+        .features ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .features li {
+            padding: 12px 0;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 1.1rem;
+        }
+
+        .features li::before {
+            content: "✅ ";
+            margin-right: 10px;
+        }
+
+        /* --- Section Prix --- */
+        .pricing {
+            text-align: center;
+            background: #eff6ff;
+            padding: 40px;
+            border-radius: 12px;
+            border: 2px dashed #3b82f6;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: bold;
+            color: #1e3a8a;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Le Guide Digital du Frigoriste</h1>
+            <p>Devenez un expert en dépannage et maintenance des systèmes de climatisation et réfrigération.</p>
+            <button class="btn-action" onclick="window.location.href='succes.html'">Télécharger le Guide Obligatoire</button>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="features">
+            <h2>Ce que vous allez découvrir dans cet E-book :</h2>
+            <ul>
+                <li><strong>Chapitre 1 :</strong> Les secrets du cycle frigorifique et la gestion des pressions.</li>
+                <li><strong>Chapitre 2 :</strong> Méthodologie pas à pas pour localiser une fuite de fluide.</li>
+                <li><strong>Chapitre 3 :</strong> Câblage et dépannage des armoires électriques de climatisation.</li>
+                <li><strong>Bonus inclus :</strong> Des fiches d'intervention prêtes à l'emploi pour vos clients.</li>
+            </ul>
+        </section>
+
+        <section class="pricing">
+            <h2>Investissez dans vos compétences dès aujourd'hui</h2>
+            <p>Accès immédiat au format PDF (lisible sur Téléphone et PC)</p>
+            <div class="price">GRATUIT</div>
+            <button class="btn-action" onclick="window.location.href='succes.html'">Obtenir Maintenant</button>
+        </section>
+    </div>
+
+</body>
+</html>
